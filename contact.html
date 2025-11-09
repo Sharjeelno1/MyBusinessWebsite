@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Sharjeel's Business</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Contact Us</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+<main>
+    <h2>Send us a message</h2>
+    <form id="contactForm">
+        <label>Name</label><br>
+        <input type="text" name="name" required><br>
+        <label>Email</label><br>
+        <input type="email" name="email" required><br>
+        <label>Message</label><br>
+        <textarea name="message" rows="5" required></textarea><br>
+        <button type="submit">Send</button>
+    </form>
+    <p id="status"></p>
+
+    <script>
+        // Demo: front-end only, shows success message
+        document.getElementById('contactForm').addEventListener('submit', function(e){
+            e.preventDefault();
+            document.getElementById('status').textContent = 'Thanks! Your message was received (demo).';
+            this.reset();
+        });
+    </script>
+</main>
+<footer>
+    <p>© 2025 Sharjeel's Business</p>
+</footer>
+</body>
+</html>
+
+
